@@ -38,7 +38,7 @@ class Bird:
         if d < 0:
             d -=2
 
-        self.y = self.y + d * 2
+        self.y = self.y + d * 1
 
         if d < 0 or self.y < self.height + 50:
             if self.tilt < self.MAX_ROTATION:
